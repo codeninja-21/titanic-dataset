@@ -1,0 +1,9 @@
+# vs code config
+.vscode/
+
+# dataset
+dataset/gender_submission.csv
+dataset/test.csv
+
+# file latihan
+titanicApp.ipynb
